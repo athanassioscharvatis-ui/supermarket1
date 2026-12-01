@@ -1385,7 +1385,9 @@
         return;
       }
       const expectedPrices = products.flatMap(product => Array(basket[product.name] || 0).fill(product.price));
-      if (enteredPrices.some((price, index) => price !== expectedPrices[index])) {
+      const sortedEntered = [...enteredPrices].sort((a, b) => a - b);
+      const sortedExpected = [...expectedPrices].sort((a, b) => a - b);
+      if (sortedEntered.some((price, index) => price !== sortedExpected[index])) {
         showHintButton("total");
         feedback("totalFeedback", "Έλεγξε τις τιμές που έγραψες. Βρες κάθε τιμή δίπλα στο προϊόν στο καλάθι.", false);
         return;
