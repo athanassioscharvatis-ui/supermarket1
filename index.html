@@ -29,7 +29,7 @@
     * { box-sizing: border-box; }
 
     html { scroll-behavior: smooth; }
-    body.large-text { font-size: 21px; }
+    body.large-text { font-size: 29px; }
     body.high-contrast {
       --ink: #111827;
       --muted: #394454;
@@ -53,9 +53,9 @@
       color: var(--ink);
       background: #f5f7fc;
       font-family: 'Nunito', 'Trebuchet MS', sans-serif;
-      font-size: 18px;
+      font-size: 23px;
       font-weight: 500;
-      line-height: 1.6;
+      line-height: 1.65;
       font-kerning: normal;
       overflow-x: hidden;
     }
@@ -105,16 +105,16 @@
     .top > div, .top > button { position: relative; z-index: 1; }
     .top h1 {
       margin: 2px 0 4px;
-      font-size: clamp(1.9rem, 4vw, 3rem);
+      font-size: clamp(2.5rem, 5vw, 4rem);
       font-weight: 900;
       letter-spacing: -.04em;
       line-height: 1.15;
     }
-    .top p { margin: 0; color: rgba(255,255,255,.88); font-weight: 600; }
+    .top p { margin: 0; color: rgba(255,255,255,.88); font-weight: 600; font-size: 1.2rem; }
     .top .eyebrow {
       margin-bottom: 8px;
       color: #e2e8ff;
-      font-size: .75rem;
+      font-size: .95rem;
       font-weight: 900;
       letter-spacing: .15em;
     }
@@ -308,7 +308,7 @@
     h2, h3, p { margin-top: 0; }
     .section-heading h2 {
       margin-bottom: 5px;
-      font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+      font-size: clamp(1.85rem, 3.4vw, 2.55rem);
       font-weight: 900;
       letter-spacing: -.035em;
     }
@@ -366,10 +366,10 @@
     }
     .product-media {
       position: relative;
-      flex: 0 0 76px;
-      width: 76px;
-      height: 76px;
-      border-radius: 14px;
+      flex: 0 0 124px;
+      width: 124px;
+      height: 124px;
+      border-radius: 18px;
       overflow: hidden;
       background: #f0f2ff;
       border: 1px solid #e2e7f5;
@@ -388,30 +388,30 @@
     .product-info { min-width: 0; flex: 1; }
     .product-name {
       overflow: hidden;
-      font-size: 1.05rem;
+      font-size: 1.42rem;
       font-weight: 900;
       text-overflow: ellipsis;
       white-space: nowrap;
     }
     .price {
       display: inline-block;
-      margin-top: 3px;
-      padding: 2px 9px;
-      border-radius: 8px;
+      margin-top: 5px;
+      padding: 4px 12px;
+      border-radius: 9px;
       color: var(--green-dark);
       background: #f2f4ff;
-      font-size: .95rem;
+      font-size: 1.32rem;
       font-weight: 900;
     }
     .add-btn {
       flex: 0 0 auto;
-      min-height: 44px;
-      padding: 9px 12px;
+      min-height: 48px;
+      padding: 10px 14px;
       border: 0;
       border-radius: 11px;
       color: var(--green-dark);
       background: var(--mint);
-      font-size: .82rem;
+      font-size: .95rem;
       font-weight: 900;
       transition: background .15s, transform .15s;
     }
@@ -542,20 +542,20 @@
     }
     .equation-box, .equation-input {
       display: grid;
-      min-width: 64px;
-      min-height: 52px;
+      min-width: 82px;
+      min-height: 66px;
       place-items: center;
-      padding: 8px 12px;
+      padding: 10px 14px;
       border: 2px solid #d8dcf5;
       border-radius: 12px;
       color: var(--green-dark);
       background: #f2f4ff;
-      font-size: 1.1rem;
+      font-size: 1.45rem;
       font-weight: 900;
       text-align: center;
     }
-    .equation-symbol { color: var(--ink); font-size: 1.35rem; font-weight: 900; }
-    .equation-input { width: 92px; border-color: var(--green); background: #fff; }
+    .equation-symbol { color: var(--ink); font-size: 1.7rem; font-weight: 900; }
+    .equation-input { width: 114px; border-color: var(--green); background: #fff; }
     .equation-input:focus { outline: 3px solid rgba(91, 33, 182, .24); outline-offset: 2px; }
     .feedback { min-height: 1.5em; margin: 14px 0 0; font-weight: 800; }
     .feedback.good { color: var(--success); }
@@ -575,12 +575,12 @@
     }
     .money-btn {
       display: flex;
-      min-height: 148px;
+      min-height: 212px;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      padding: 12px 10px;
+      gap: 10px;
+      padding: 16px 12px;
       border: 2px solid #e1e5f1;
       border-radius: 16px;
       color: var(--ink);
@@ -598,57 +598,39 @@
       align-items: center;
       justify-content: center;
       width: 100%;
-      height: 82px;
+      height: 122px;
       padding: 2px;
     }
     .money-photo {
       display: block;
       max-width: 100%;
-      max-height: 78px;
+      max-height: 118px;
       object-fit: contain;
     }
     .note-photo {
-      width: 146px;
-      height: 76px;
-      border-radius: 5px;
+      width: 204px;
+      height: 108px;
+      border-radius: 7px;
       border: 1px solid rgba(15, 23, 42, .14);
       box-shadow: 0 5px 12px rgba(24, 34, 56, .22), 0 1px 2px rgba(24, 34, 56, .14);
     }
     .coin-photo {
-      width: 74px;
-      height: 74px;
+      width: 112px;
+      height: 112px;
       border-radius: 50%;
       filter: drop-shadow(0 5px 9px rgba(24, 34, 56, .28));
-    }
-    .money-photo {
-      display: block;
-      max-width: 100%;
-      max-height: 72px;
-      object-fit: contain;
-    }
-    .note-photo {
-      width: 132px;
-      height: 70px;
-      border-radius: 6px;
-      filter: drop-shadow(0 4px 7px rgba(24, 34, 56, .22));
-    }
-    .coin-photo {
-      width: 68px;
-      height: 68px;
-      border-radius: 50%;
-      filter: drop-shadow(0 4px 7px rgba(24, 34, 56, .24));
     }
     .money-symbol {
       display: block;
       color: var(--green-dark);
-      font-size: 1.08rem;
+      font-size: 1.52rem;
       font-weight: 900;
       line-height: 1.1;
     }
     .money-btn small {
       display: block;
       color: var(--muted);
-      font-size: .78rem;
+      font-size: 1.02rem;
       font-weight: 800;
     }
 
@@ -658,7 +640,7 @@
       border-radius: 12px;
       background: #f3f5ff;
     }
-    .selected-total strong { color: var(--green-dark); font-size: 1.15rem; }
+    .selected-total strong { color: var(--green-dark); font-size: 1.4rem; }
     .payment-calculation {
       min-height: 1.6em;
       margin: 10px 0 14px;
@@ -668,6 +650,7 @@
       color: var(--green-dark);
       background: #f2f4ff;
       font-weight: 900;
+      font-size: 1.15rem;
     }
     .receipt { border-top: 5px solid var(--yellow); }
     .receipt p { margin: 8px 0; color: var(--muted); }
@@ -675,7 +658,7 @@
       display: block;
       margin: 8px 0 18px;
       color: var(--green-dark);
-      font-size: 2.1rem;
+      font-size: 2.65rem;
       font-weight: 900;
     }
 
@@ -692,9 +675,8 @@
       background: #f3f5ff;
     }
     .change-facts span, .change-facts strong { display: block; }
-    .change-facts span { color: var(--muted); font-size: .85rem; }
-    .change-facts strong { color: var(--green-dark); font-size: 1.2rem; }
-    #makeChangePanel { margin-top: 22px; }
+    .change-facts span { color: var(--muted); font-size: .95rem; }
+    .change-facts strong { color: var(--green-dark); font-size: 1.5rem; }
     #makeChangePanel h2 { margin-bottom: 4px; font-size: 1.45rem; }
     #makeChangePanel > p:not(.feedback) { color: var(--muted); }
     #makeChangePanel .money-grid { margin-top: 18px; }
@@ -801,9 +783,9 @@
         <p class="muted">Ρύθμισε τα προϊόντα, τις τιμές και το ποσό πληρωμής πριν ξεκινήσει η αγορά. Οι ρυθμίσεις κλειδώνουν όσο υπάρχουν προϊόντα στο καλάθι.</p>
         <label class="level-control" for="paymentExtra">Επιπλέον ποσό πληρωμής
           <select id="paymentExtra" data-config>
-            <option value="0">Ακριβώς το κόστος</option>
+            <option value="0" selected>Ακριβώς το κόστος</option>
             <option value="1">1 € παραπάνω</option>
-            <option value="2" selected>2 € παραπάνω</option>
+            <option value="2">2 € παραπάνω</option>
             <option value="5">5 € παραπάνω</option>
             <option value="10">10 € παραπάνω</option>
           </select>
