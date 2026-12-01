@@ -203,14 +203,6 @@
       font-weight: 800;
     }
 
-    .current-instruction {
-      margin: -14px 0 24px;
-      padding: 13px 17px;
-      border-left: 5px solid var(--yellow);
-      border-radius: 12px;
-      background: #fff7ed;
-      font-weight: 900;
-    }
     .back-button { flex: 0 0 auto; }
 
     .payment-target {
@@ -730,7 +722,6 @@
       .step b { width: 29px; height: 29px; }
       .section-heading { align-items: flex-start; flex-direction: column; }
       .back-button { width: 100%; }
-      .current-instruction { margin-top: -10px; }
       .shop-options { align-items: stretch; flex-direction: column; }
       .counter { align-self: flex-start; padding: 7px 11px; font-size: .78rem; }
       .products { grid-template-columns: 1fr; }
@@ -801,7 +792,6 @@
       <div class="step" data-step="3"><b>3</b><span>Πληρωμή</span></div>
       <div class="step" data-step="4"><b>4</b><span>Ρέστα</span></div>
     </nav>
-    <p id="currentInstruction" class="current-instruction" aria-live="polite" aria-atomic="true"></p>
 
     <!-- Βήμα 1: Αγορές -->
     <section id="shopStage" class="stage">
@@ -1193,14 +1183,6 @@
       ["shopStage", "calculationStage", "paymentStage", "changeStage", "successStage"].forEach(id => $(id).classList.add("hidden"));
       $(name).classList.remove("hidden");
       const number = { shopStage: 1, calculationStage: 2, paymentStage: 3, changeStage: 4, successStage: 4 }[name];
-      const instructions = {
-        shopStage: "Βήμα 1 από 4. Διάλεξε προϊόντα και πρόσθεσέ τα στο καλάθι.",
-        calculationStage: "Βήμα 2 από 4. Πρόσθεσε τις τιμές για να βρεις το κόστος.",
-        paymentStage: "Βήμα 3 από 4. Διάλεξε χρήματα ίσα με τον στόχο πληρωμής.",
-        changeStage: "Βήμα 4 από 4. Βρες τα ρέστα και σχημάτισέ τα με χρήματα.",
-        successStage: "Η αγορά ολοκληρώθηκε. Μπράβο για την προσπάθειά σου!"
-      };
-      $("currentInstruction").textContent = instructions[name];
       document.querySelectorAll(".step").forEach(s => {
         const active = Number(s.dataset.step) === number;
         s.classList.toggle("active", Number(s.dataset.step) <= number);
@@ -1465,7 +1447,7 @@
       const stage = document.querySelector(".stage:not(.hidden)");
       const heading = stage && stage.querySelector("h2");
       const instruction = stage && stage.querySelector(".section-heading p");
-      const text = [heading && heading.textContent, instruction && instruction.textContent, $("currentInstruction").textContent]
+      const text = [heading && heading.textContent, instruction && instruction.textContent]
         .filter(Boolean)
         .join(". ");
       if (!text) return;
